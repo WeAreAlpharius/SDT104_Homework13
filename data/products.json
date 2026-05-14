@@ -1,0 +1,28 @@
+[
+{"id": 1,
+"title": "Introduction to JavaScript",
+"description": "JavaScript is a programming language",
+"imageUrl": "https://repository-images.githubusercontent.com/539560750/278d0bbf-6aaf-4f38-a18f-e328305bcd7b",
+"link": "https://javascript.info/"
+}, 
+{"id": 2,
+"title": "DOM model",
+"description": "DOM model of wed page",
+"imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5a/DOM-model.svg",
+"link": "https://en.wikipedia.org/wiki/Document_Object_Model"
+}, {"id": 3,
+"title": "HTML",
+"description": "HTML is markup language for web pages",
+"imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEc9A_S6BPxCDRp5WjMFEfXrpCu1ya2OO-Lw&s",
+"link": "https://uk.wikipedia.org/wiki/HTML"
+}, {"id": 4,
+"title": "CSS",
+"description": "CSS is a style sheet language",
+"imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Official_CSS_Logo.svg/250px-Official_CSS_Logo.svg.png",
+"link": "https://en.wikipedia.org/wiki/CSS"
+}, {"id": 5,
+"title": "XML",
+"description": "Extensible Markup Language (XML) is a markup language and file format for storing, transmitting, and reconstructing data.",
+ "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Extensible_Markup_Language_%28XML%29_logo.svg/500px-Extensible_Markup_Language_%28XML%29_logo.svg.png"
+}
+]
